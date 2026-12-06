@@ -59,6 +59,9 @@ officielles et du texte Oracle actuel des cartes, plutôt que de mémoire, et qu
   vers un arbitre.
 - **Contestations.** Contestez une réponse devant cinq juges adverses ; seule une cause unanime entre dans votre
   registre. Voir [CHALLENGE.md](plugin/skills/bishop-and-barrister/CHALLENGE.md).
+- **Scénarios de test.** Les décisions officielles qui nomment deux cartes, ou une carte et une mécanique,
+  exportées en tests d'interaction structurés pour moteurs de règles, la décision mot pour mot à côté. Voir
+  [scenarios.md](plugin/skills/bishop-and-barrister/reference/scenarios.md).
 - **En local.** Votre registre de décisions et vos documents restent sur votre machine.
 
 ## Prérequis

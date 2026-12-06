@@ -54,6 +54,9 @@ current Oracle card text instead of from memory, and cites the rules it relies o
 - **Honest when unsettled.** If nothing official decides a question, it says so and points you to a judge.
 - **Challenges.** Dispute an answer before five adversarial judges; only a unanimous case enters your record.
   See [CHALLENGE.md](plugin/skills/bishop-and-barrister/CHALLENGE.md).
+- **Test scenarios.** Official rulings that name two cards, or a card and a mechanic, exported as
+  structured interaction tests for rules engines, the ruling verbatim beside them. See
+  [scenarios.md](plugin/skills/bishop-and-barrister/reference/scenarios.md).
 - **Local.** Your rulings record and documents stay on your machine.
 
 ## Requirements

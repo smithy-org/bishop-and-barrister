@@ -1,0 +1,3631 @@
+{
+ "about": "Gold labels for judge.py scenarios: character offsets into each official ruling, found by its text_sha256 in your own record. No ruling text is stored here.",
+ "labelled_by": "Claude (a separate agent, given the format definition and the ruling texts only, never the parser output), 2026-12-06",
+ "sample": "dev: 120 distinct ruling texts (50 interaction, 50 mechanic, 20 clarification), first by SHA-256 of \"sample|\" + text_sha256; the parse was tuned on these. holdout: 60 more (25, 25, 10), first by SHA-256 of \"holdout|\" + text_sha256, labelled after tuning and never used for it. Both from the Scryfall rulings file of 2026-10-25.",
+ "labels": [
+  {
+   "text_sha256": "71db3b052afb7b4d570636b8090d666665016ea93deb07248eb7911718da9c52",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      123
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "897d2ad1c2feba39a811d0a36ce25955412ee1b0be07cc455d154e2bf382809b",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      183
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "68348de5762cb5691fc12cdffcb4ace0a25d80a72308f8a4a3491d118e5852a7",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      98
+     ],
+     "expected_outcome": [
+      100,
+      141
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "2f241195d6ac4ad49db12e308219692b53d8ca81bdc1b614d6ddaf1889419124",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      110
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "03d8de3acd971e2cc0fd165acbcc6970cddc07d87169c18783f614a3555226de",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      208
+     ]
+    },
+    {
+     "situation": [
+      226,
+      308
+     ],
+     "expected_outcome": [
+      310,
+      365
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "6bd72e6ddbe63d28bdab79f6c752174969b05bf2ed2cb90f3cc737c9fec04523",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      270
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "c03849c3fe1c08bb9dae284104357c5b743bceeebca803ce981ec8c8dc37c2ad",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      243
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "465b303ee45511de82421c2c6857ef3a2d2a08e56fcad95c1a20fcec1011dd31",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      98
+     ]
+    },
+    {
+     "situation": [
+      104,
+      116
+     ],
+     "expected_outcome": [
+      118,
+      151
+     ]
+    },
+    {
+     "situation": [
+      156,
+      221
+     ],
+     "expected_outcome": [
+      223,
+      238
+     ]
+    },
+    {
+     "situation": [
+      256,
+      318
+     ],
+     "expected_outcome": [
+      320,
+      571
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "ec94b88e4266d780c0c74e5b8223c79e554a7e08eb974496d041788a2058d676",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      118
+     ],
+     "expected_outcome": [
+      120,
+      202
+     ]
+    },
+    {
+     "situation": [
+      216,
+      320
+     ],
+     "expected_outcome": [
+      322,
+      400
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "23a1e8b3d20e22be8e562fa0935a8be66a42f445fede214363115401f443ed6c",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      113
+     ],
+     "expected_outcome": [
+      115,
+      208
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "ac66509844551808dd6ced03a65fcba56dff35bd859cc3f4787b9ddf4083dc7c",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      122
+     ]
+    },
+    {
+     "situation": [
+      127,
+      139
+     ],
+     "expected_outcome": [
+      141,
+      244
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "6e3f5632f6d7f3f80dd227bb3eaa1d394b8a4b819cf92f564a45ec5441925e48",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      124
+     ],
+     "expected_outcome": [
+      131,
+      222
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "a82cc350911a92bac0e053a1835ef78a2fb2eda864fbd685a6fec63b57ee9aa2",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      43
+     ],
+     "expected_outcome": [
+      45,
+      106
+     ]
+    },
+    {
+     "situation": [
+      111,
+      158
+     ],
+     "expected_outcome": [
+      159,
+      216
+     ]
+    },
+    {
+     "situation": [
+      234,
+      306
+     ],
+     "expected_outcome": [
+      308,
+      383
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "16bec532efe752a76b1e1a1550b5df1aa973abeecf8e3c0a0ae2ca68986cf700",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      353
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "f9987a61920cc14792b8e5d161790327b2ec973fc4cdc6c9f214d227d45edcd5",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      136
+     ],
+     "expected_outcome": [
+      138,
+      168
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "e818a1e2222f587ebba88b2a592b488ec5cc84b19df247cb7013a08b7799e312",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      120
+     ],
+     "expected_outcome": [
+      122,
+      566
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "025a958c14f1ebcabbd2691434a4566935a3fd8b7bd3a4bfbbfc8985c9819d1f",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      50,
+      115
+     ],
+     "expected_outcome": [
+      0,
+      40
+     ]
+    },
+    {
+     "situation": null,
+     "expected_outcome": [
+      117,
+      244
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "03030875385e7d38b8931259b9d11a5c922e2a4097b9d6aae5d3e46583b3d9d2",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      169
+     ],
+     "expected_outcome": [
+      171,
+      224
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "ac16c69b9af9c0238d06701d38e909e2aaf00d6b35e5adb8632daa923d9475cc",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      152
+     ],
+     "expected_outcome": [
+      154,
+      256
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "3c913bdba960a03d299f351834fa0a4f523797786849907523e7d0c6e0930e79",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      132
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "e299a548f23a1eb0e37f49ba038eda4e631d05ac9360ed9a178950f8b44a8979",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      143
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "8be51633346fcfeab2c8aa5e03faaf1177e87ede84e52a7f4a15d0b6f2dde12a",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      349
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "f4a2b07d2d9aa1a67c66f4539ef4f9381e3d1a229fa1e354914f74f7aac055ee",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      415
+     ]
+    },
+    {
+     "situation": [
+      420,
+      461
+     ],
+     "expected_outcome": [
+      463,
+      483
+     ]
+    },
+    {
+     "situation": [
+      488,
+      533
+     ],
+     "expected_outcome": [
+      535,
+      688
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "9575d43760bc8c3d518420c4bbbe5cdead1f0d0979be4f42f92162963da470d0",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      97
+     ],
+     "expected_outcome": [
+      99,
+      126
+     ]
+    },
+    {
+     "situation": [
+      153,
+      184
+     ],
+     "expected_outcome": [
+      128,
+      149
+     ]
+    },
+    {
+     "situation": [
+      189,
+      305
+     ],
+     "expected_outcome": [
+      307,
+      360
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "8676885eaf8b5aab444ac0ed35621f74495d61add593a6501869e17c61bd58b8",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      41
+     ],
+     "expected_outcome": [
+      43,
+      72
+     ]
+    },
+    {
+     "situation": [
+      90,
+      239
+     ],
+     "expected_outcome": [
+      241,
+      273
+     ]
+    },
+    {
+     "situation": [
+      287,
+      333
+     ],
+     "expected_outcome": [
+      335,
+      370
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "6071dbb21f566e770b981dc4db27fb91122e59545fa41914224252fdc8177403",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      129
+     ],
+     "expected_outcome": [
+      131,
+      293
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "8b5b32b8ae1c9c863b326c85d974322fc78745509a8961167cd8dcf111c5fa6d",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      46
+     ],
+     "expected_outcome": [
+      48,
+      139
+     ]
+    },
+    {
+     "situation": [
+      157,
+      319
+     ],
+     "expected_outcome": [
+      321,
+      391
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "6d9e40bc4321a71deceb0dcfdf8a419b4146f7820b8e88431bfb3d2f6ad01373",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      200
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "259493b7b7a7060e4b059c6a8e6b240a1cddc4aa2ba370439df19dde3c8ff619",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      285
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "f82dd7870bde5b28136adc2a6e950b63a3f4b34c7965d686235e1d8aa81f198b",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      45
+     ],
+     "expected_outcome": [
+      47,
+      63
+     ]
+    },
+    {
+     "situation": [
+      81,
+      181
+     ],
+     "expected_outcome": [
+      183,
+      311
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "0d962bdac068eb3ac268b4f09aa9f280c4fa57ed3a04491e9a63e500c8200744",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      97
+     ],
+     "expected_outcome": [
+      104,
+      207
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "7e785738cd15e6d354bcd850374099275fd3935c1a859f23eef598d6a5fc09a6",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      281
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "d8c74905d7018ba7c585fe9a226739da75968462b3f404bb9b9db3a3d5139e69",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      114
+     ],
+     "expected_outcome": [
+      116,
+      257
+     ]
+    },
+    {
+     "situation": [
+      262,
+      319
+     ],
+     "expected_outcome": [
+      321,
+      501
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "03d12912136799586e99ef1cdce25286899c3f5031f1eb0129aa2aa77583f588",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      420
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "7db256d6131fe4ae7340f39ee201b9159922a5d18d5c270d4388d51b8956abd0",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      168
+     ],
+     "expected_outcome": [
+      170,
+      312
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "8276e64411b90821d1eaa6117017613356449918dfd755e7c106377edcd689ab",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      515
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "de081243365ae9ec9c9c747a666bc41ac10c71e3f6afff320db2f7bff6bfadd9",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      393
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "0d9953e0fda0fd71b2d80eadfdd4dcbe24fa338ac9b6b2bc747a8c0c4faaed35",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      111
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "62d32fb7ab8c743723335fb50a3c0ed6f0abf3b715712be12c62b192874df960",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      81
+     ]
+    },
+    {
+     "situation": [
+      99,
+      142
+     ],
+     "expected_outcome": [
+      144,
+      225
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "c62b563b44e0377fe6b18e4824e32f9d41f6a8f5b930829f01e552fdb219434d",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      102
+     ],
+     "expected_outcome": [
+      104,
+      143
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "4c17b58f49065429d8a75292ae06f3968dae92d7f45556e94f273298b37c2559",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      74,
+      165
+     ],
+     "expected_outcome": [
+      0,
+      65
+     ]
+    },
+    {
+     "situation": [
+      170,
+      231
+     ],
+     "expected_outcome": [
+      233,
+      370
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "4525bd627a59ebf956024eca2a7a235696e931575ba321854130ab8f6e16162c",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      68
+     ],
+     "expected_outcome": [
+      70,
+      168
+     ]
+    },
+    {
+     "situation": [
+      173,
+      251
+     ],
+     "expected_outcome": [
+      253,
+      289
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "870398c818cebc2c2fc65ce3263d77420c4a082aeed1b2c4d173f7896ddf3a97",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      50
+     ],
+     "expected_outcome": [
+      51,
+      144
+     ]
+    },
+    {
+     "situation": [
+      149,
+      226
+     ],
+     "expected_outcome": [
+      228,
+      263
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "bd56d8c9935c2d655125de13ac1219b27328f6aa3eceb84027db4d46a3ddcd3a",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      11,
+      45
+     ],
+     "expected_outcome": [
+      47,
+      218
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "ee34814c99d3cd8c674709a8aa06c832caa15ec8e10fe7f4538550328009d3ea",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      171
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "d8aac1b39445a9f8cb554366985f1229d6216863cd366414d766659a71c7c0c1",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      3,
+      113
+     ],
+     "expected_outcome": [
+      115,
+      185
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "5c9a1a6d047d410767bd26df9e5827409f6c3acbfab069611a0bf0261f79641c",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": [
+      56,
+      99
+     ],
+     "expected_outcome": [
+      101,
+      153
+     ]
+    },
+    {
+     "situation": [
+      158,
+      253
+     ],
+     "expected_outcome": [
+      255,
+      281
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "84b65a1253d28798af295aa042991c98ecb2c9a2008e577d3152ee4e9b8511f6",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      136
+     ]
+    },
+    {
+     "situation": [
+      154,
+      218
+     ],
+     "expected_outcome": [
+      220,
+      345
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "98699c4386bc10e0bd64e2b846dfdbaa823c7c0904c4d9f1e86b48b6dc0bbf5c",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      154
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "bc131d7a3b5026d2b97dbd8c48e6962c7bb7f8bdbf45528d2cffcd094b5f0e63",
+   "kind": "interaction",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      231
+     ]
+    },
+    {
+     "situation": [
+      249,
+      282
+     ],
+     "expected_outcome": [
+      284,
+      342
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "1db783084ae5e7c096393c5bf52a61a7775f27c1ed33bd8725250c7601226d26",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      117
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "10b3537e1c2ed6618df2861f99371586a05b4eac4bffcb1a0d4637aa59772763",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": [
+      3,
+      123
+     ],
+     "expected_outcome": [
+      125,
+      418
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "89bba90edf42197321a98716ecb7b0db8fe4cd1636a8d07c061d7ed0f75d4cae",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      256
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "3fc818550d22ec797f447fafecb5abf9ac78cf0fb9abe65a502fd8707ad618cc",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": [
+      96,
+      186
+     ],
+     "expected_outcome": [
+      0,
+      86
+     ]
+    },
+    {
+     "situation": [
+      208,
+      241
+     ],
+     "expected_outcome": [
+      188,
+      199
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "7b60f5e246e1aee429c4bdb519697993885ff261dcfc3baad08069371332888e",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      84
+     ]
+    },
+    {
+     "situation": [
+      89,
+      189
+     ],
+     "expected_outcome": [
+      191,
+      349
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "d543ea8890cb9f2e52558777ff70d5a77e2af7546ccdd5f137c10d58b6e174a5",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      171
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "8b5ced1cd4cf2bbfb02ab75460f891993e6b4daac0f7f2198a4f75f121e4775b",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      140
+     ]
+    },
+    {
+     "situation": [
+      145,
+      182
+     ],
+     "expected_outcome": [
+      184,
+      240
+     ]
+    },
+    {
+     "situation": [
+      249,
+      279
+     ],
+     "expected_outcome": [
+      281,
+      307
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "3bd7523694900325dd50d1c4f2a868b97495a5a7890aa87eb891cc510fcb0b9e",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      86
+     ]
+    },
+    {
+     "situation": [
+      104,
+      179
+     ],
+     "expected_outcome": [
+      181,
+      225
+     ]
+    },
+    {
+     "situation": [
+      239,
+      455
+     ],
+     "expected_outcome": [
+      457,
+      491
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "7a3d10b8c113e2f9c37ae5cd8549939b45fd7dd6a4be5538030ba1cc10ed8d26",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      78
+     ]
+    },
+    {
+     "situation": [
+      96,
+      152
+     ],
+     "expected_outcome": [
+      154,
+      222
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "3f1c345ebabcdadb64c379046342ae855ff7e7b23f72090317025cc8353c3c85",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      222
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "62ced517a351aba52b75e456789383d1f7f99e73b0a3b0badfd2b48895c95eff",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      184
+     ]
+    },
+    {
+     "situation": [
+      189,
+      234
+     ],
+     "expected_outcome": [
+      236,
+      273
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "06ea7f23d875eac3241f7c6da4830284c4ab71ba855fef0df330253736602e25",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      126
+     ]
+    },
+    {
+     "situation": [
+      139,
+      263
+     ],
+     "expected_outcome": [
+      265,
+      389
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "a4d13f13880c36dfce1c1f1fcc607e21cb4da845982f940099fd409d8679f8c1",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": [
+      5,
+      58
+     ],
+     "expected_outcome": [
+      60,
+      203
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "ce2179af492ad4ebe3dbc10abb6caa87bcf2dbb115811bb479f596d38ad556ca",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      102
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "e59e1a279aae2ca4e70b9b4e92b66c34f23742c820922825166e58030082ef38",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": [
+      3,
+      91
+     ],
+     "expected_outcome": [
+      93,
+      186
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "5a2016009324e546acc965f3fdf98862069af1f12e0b022f2b76bead504564d5",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      104
+     ]
+    },
+    {
+     "situation": [
+      118,
+      201
+     ],
+     "expected_outcome": [
+      203,
+      280
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "f5428f693396423419953a972d614c3d3edcce72edc0243f7c0ddd429f341bb0",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": [
+      3,
+      117
+     ],
+     "expected_outcome": [
+      119,
+      151
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "165f586867fe7a36dce46ecc5de853f8bd55f2aa501863347ddbc1fc093c56d8",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      38
+     ]
+    },
+    {
+     "situation": [
+      46,
+      161
+     ],
+     "expected_outcome": [
+      163,
+      320
+     ]
+    },
+    {
+     "situation": [
+      429,
+      459
+     ],
+     "expected_outcome": [
+      322,
+      425
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "b0dd718f40f62dc2f78b0696b47682d17e70ab93f7cca4bee75886de4c37b25c",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      446
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "d61502cea152ca15ff1431d4970052e67ed5cbf9ac924d5d859c3e8c4acf220d",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      195
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "b21c3e915d746b112e94fd7ea54d908d29354b3c0647abc69b7a964adb2167e4",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      95
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "f3db1e3663de2c68865e191a10c1418128ed14c1baff6491f1da2003958b7d6e",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": [
+      28,
+      174
+     ],
+     "expected_outcome": [
+      0,
+      24
+     ]
+    },
+    {
+     "situation": [
+      214,
+      296
+     ],
+     "expected_outcome": [
+      176,
+      210
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "8715ba4632dabbd8b9cb9a78d4ac0007fd1a90155fba31c3d843c9c0235753e7",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      43
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "3b391a6411ffd28866f6d6efddff45f6325cae7eec5ce5d636f3644f9e89ffc8",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      115
+     ]
+    },
+    {
+     "situation": [
+      120,
+      179
+     ],
+     "expected_outcome": [
+      181,
+      261
+     ]
+    },
+    {
+     "situation": [
+      277,
+      342
+     ],
+     "expected_outcome": [
+      344,
+      431
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "cd940c7f317da5b19dd7285ee5c52c0a85776347563e9342bedca8ae73454011",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": [
+      3,
+      45
+     ],
+     "expected_outcome": [
+      47,
+      139
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "705f2d8384fb7088887c64bf88377c384720257e38dda29ff69c2b272ef216a1",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      86
+     ]
+    },
+    {
+     "situation": [
+      104,
+      179
+     ],
+     "expected_outcome": [
+      181,
+      236
+     ]
+    },
+    {
+     "situation": [
+      250,
+      457
+     ],
+     "expected_outcome": [
+      459,
+      493
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "fe954917127fac573d534e8e92037bafb3d4bf858ec29fa8c4721dfd9334355a",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": [
+      6,
+      36
+     ],
+     "expected_outcome": [
+      38,
+      157
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "de2c53a41037925a89afd128b1b1417199d25748b68beaf7118fcb0ecd9b40dc",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      66
+     ]
+    },
+    {
+     "situation": [
+      71,
+      108
+     ],
+     "expected_outcome": [
+      110,
+      136
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "c52b3089d8a4352005d6b20ccf23b2918945a1fadaf569eca25a7af73ad2ec10",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      241
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "3ad6b51dfa5e6fac2abf071d700babda813bf609f909298b512fff52995961fb",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      54
+     ]
+    },
+    {
+     "situation": [
+      227,
+      297
+     ],
+     "expected_outcome": [
+      56,
+      217
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "b9422ea89a40a2f3cf03b6db7b8572d2cd7d8c4a936182537e1371a7c1c0a07b",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      379
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "40e15fdf9a789c48a4911bef2a438c47660dbd8989a84b5d6984d5f65957d3c6",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      62
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "c69afdbaf22f5609e3e14dda8ffe14063551530402f6b8a6fa3d0d1c98070b6b",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      262
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "d2f12f58e44818e975f245cb4b8e5e9d9cac86823bffa26b00c33f222c90d96f",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      204
+     ]
+    },
+    {
+     "situation": [
+      218,
+      252
+     ],
+     "expected_outcome": [
+      254,
+      308
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "0623c682ffe0c89667255cc8614bfeb7771dcdb3acf42b09d155cafdd239f473",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      55
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "9988723b74f3260daf984edb649a87df02134691a194c453d8350dd456392d3f",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      171
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "c0eb63126474c7afd0cfde2710181e885f3c9b493f39524d66e5b6f89cc580df",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": [
+      3,
+      121
+     ],
+     "expected_outcome": [
+      123,
+      183
+     ]
+    },
+    {
+     "situation": [
+      188,
+      200
+     ],
+     "expected_outcome": [
+      202,
+      345
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "4fb3da674ee61ed93c897dc7192e75843a002481499002261aa373cfa13eb4b1",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      95
+     ]
+    },
+    {
+     "situation": [
+      189,
+      227
+     ],
+     "expected_outcome": [
+      96,
+      185
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "1c62fe7741894c3e22b88b263fdc1c22c2f8be6457e6dd1531a241a4d6b2df7c",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      78
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "739fcd47477f43b702c07b101ba22b888576001fdba2fdbb27231d40bcbccf5a",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": [
+      3,
+      83
+     ],
+     "expected_outcome": [
+      85,
+      126
+     ]
+    },
+    {
+     "situation": [
+      144,
+      189
+     ],
+     "expected_outcome": [
+      191,
+      221
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "06cdd5a6c4c17406610fb03139785cb0e8df42d3d5abd28c97b208ff77d3c163",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      122
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "d4d68afb7c5fc15e98a44ba2410fb6501755f73c4d833e80798a894c859bf832",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      106
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "c28a7f4a344b57f22cca94ee3534f5c61188cb91326c94bf8071b9e10a4ab2ac",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      478
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "bbd329777c34b0fa56a5d0ddfeb1d3727ebfa2e9b2e8c4982dca70dabd210e4c",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      100
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "9c6adfd9f1ccec342edd8b48629e45f8b44403e34dc64ae5abfc7a083ae1c36e",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": [
+      3,
+      34
+     ],
+     "expected_outcome": [
+      36,
+      119
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "1b3ffc68856a20ab06b15f324ad7861bb01ca12670f288f425f9867820e20529",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      32
+     ]
+    },
+    {
+     "situation": [
+      51,
+      94
+     ],
+     "expected_outcome": [
+      96,
+      178
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "ae128e34210c3876d93872ac527ee29097438482c62e557de42c1e31c04dd785",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      286
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "978b089128058ce763b48a369b0b2f4a6420280d5d83119e24a90bf0c84ad418",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      102
+     ]
+    },
+    {
+     "situation": [
+      120,
+      164
+     ],
+     "expected_outcome": [
+      166,
+      240
+     ]
+    },
+    {
+     "situation": [
+      256,
+      323
+     ],
+     "expected_outcome": [
+      325,
+      379
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "c59256ab062228320452491f34edd3f4f8ca656a3e5f3781da89dce7cefc26cd",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      184
+     ]
+    },
+    {
+     "situation": [
+      189,
+      203
+     ],
+     "expected_outcome": [
+      205,
+      237
+     ]
+    },
+    {
+     "situation": [
+      242,
+      266
+     ],
+     "expected_outcome": [
+      268,
+      310
+     ]
+    },
+    {
+     "situation": [
+      315,
+      361
+     ],
+     "expected_outcome": [
+      363,
+      392
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "51c29ce19e1cbfe396d31a598072fcb9104ca7ca7e03d8ed01085998b9a4cdbc",
+   "kind": "mechanic",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      73
+     ]
+    },
+    {
+     "situation": [
+      78,
+      106
+     ],
+     "expected_outcome": [
+      108,
+      157
+     ]
+    },
+    {
+     "situation": [
+      177,
+      242
+     ],
+     "expected_outcome": [
+      244,
+      295
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "b6af02880a85af0a45e92ed6e148cc55da50f60d0d22ea512b82502a27e5706c",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      163
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "ec8796342aac11fbc59cfc2feb5fb2660bc3eea39fc6a88203def1a65dbe4cd7",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": [
+      89,
+      97
+     ],
+     "expected_outcome": [
+      0,
+      85
+     ]
+    },
+    {
+     "situation": null,
+     "expected_outcome": [
+      99,
+      138
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "2d094a8a6ac091c7094e2164cf445218174d5f3efc3cf7e7c15ac074ae1934a8",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": [
+      48,
+      70
+     ],
+     "expected_outcome": [
+      0,
+      38
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "5b924b6d33be3a306ea280c7f70f12b213f49d0f7f235c364c3b7bb75c9055df",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      94
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "10e88812e91e9f1ec93ed346f56a3088c8bd234fb383eadff793f1de6b5b7adc",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      124
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "78f6496b4355ca8312705cf93646b552ae15549122c13ab04770f6e5643a3da2",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      122
+     ]
+    },
+    {
+     "situation": [
+      127,
+      135
+     ],
+     "expected_outcome": [
+      137,
+      169
+     ]
+    },
+    {
+     "situation": [
+      174,
+      198
+     ],
+     "expected_outcome": [
+      200,
+      242
+     ]
+    },
+    {
+     "situation": [
+      247,
+      309
+     ],
+     "expected_outcome": [
+      311,
+      340
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "83dad4837b16344894eb743adf5e2bd233a77d1e3985b15a9c012a0e6077dd3e",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": [
+      3,
+      44
+     ],
+     "expected_outcome": [
+      46,
+      128
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "53b54bc4fdff6704eb4edc3c0f91500576592e53a34325bd0ba54b2640b4ad2d",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": [
+      89,
+      122
+     ],
+     "expected_outcome": [
+      0,
+      79
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "d68cb94fa8c8a3d1919574ed78179abf74558b87b9d80c81a20cbac4a276fbe3",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      95
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "3d1dedcb92c857d84ab1c431ce152266edc500a648fdb3612298ce779cc4de95",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      326
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "1eb18c5a7b45c707836062bdfd1c0402307202156b87ef4ddd63b0438793d525",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": [
+      3,
+      121
+     ],
+     "expected_outcome": [
+      123,
+      186
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "084a337ebd885d5542d202a9720d4aa6af3cbfc8766ca5b167b0e0c9bf0f8b7e",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      154
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "3c9588ff1c85d9c1f21abc4e45897432e5537ee27b7bc6c544f0d5210b4821a6",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      64
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "20ccfd8208067613188e5b747747fd885ca98549be19f7308587ce45d4a0b6c7",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": [
+      3,
+      110
+     ],
+     "expected_outcome": [
+      112,
+      259
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "92cf8977561d97801c4af2b8e83c5e990065b707d8bd990a275e9bcc6776fe89",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      105
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "cc00405dded6a455eb523033a67e5c2151a3518c473e4814813cf45cc03c62ae",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      72
+     ]
+    },
+    {
+     "situation": [
+      90,
+      124
+     ],
+     "expected_outcome": [
+      126,
+      195
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "66539219cdf9b6ab55a7a4b79c4ba36f345d82fae5d0758e54fe35796c87f6ea",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      218
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "d2872a44d4e63eedcf123dc96196a569f6476ec596f66661b607416eec3c0ac7",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      368
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "efbe6a306e2fe0c425082ec26f1ec87f4803dce3abcb249d5ee442e5e04847b2",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      209
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "f077878581e62c55b63526680b57ae7acc566c4b2a97d29d6175cc01e527f023",
+   "kind": "clarification",
+   "cases": [
+    {
+     "situation": [
+      3,
+      38
+     ],
+     "expected_outcome": [
+      40,
+      78
+     ]
+    }
+   ],
+   "set": "dev"
+  },
+  {
+   "text_sha256": "8a0fb8f89556f469e6c3680e13ec3b022fd40da6543b6c9ece579869e03f75cf",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      86
+     ]
+    },
+    {
+     "situation": [
+      104,
+      155
+     ],
+     "expected_outcome": [
+      157,
+      171
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "966c4c54b796a81ec7a1b2058ceaa4778676aeaeebcb0c84426b2fe60b9ad5c8",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      83
+     ],
+     "expected_outcome": [
+      85,
+      140
+     ]
+    },
+    {
+     "situation": [
+      145,
+      204
+     ],
+     "expected_outcome": [
+      206,
+      261
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "51035e2846331c616a9b844be68e6bff30b6e5714bfdcced68cf69620aee7dc7",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      149
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "fc1357879c60387675214a576fcadea369bf95b7b6cf0723534b172a3659153b",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      143
+     ],
+     "expected_outcome": [
+      145,
+      174
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "ef0861a885f494e0d6c71df3ee41de6481e83a1a15a14a4d410454cdc33efa8b",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      378
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "f1c79319eff2156538888bf1752cbbf2139646f42197b511522060797b6c5186",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      97
+     ],
+     "expected_outcome": [
+      99,
+      168
+     ]
+    },
+    {
+     "situation": [
+      311,
+      338
+     ],
+     "expected_outcome": [
+      170,
+      306
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "579e677f207ca6e3efed301df18e4a5934cb6dfdfd2cba5b747bef40f2c570ec",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      147
+     ]
+    },
+    {
+     "situation": [
+      174,
+      320
+     ],
+     "expected_outcome": [
+      149,
+      170
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "84706a7f209d0d5080d3ff82f740727c145d0691df17804379ab59fffa5761d1",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      370
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "bbd480925826feeaab38885fa12c7aa1125aa285742452916cffb2e576f7b306",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      282
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "69ae4437d5659a6d1be234c266434d4da9dd4623ed0d28c456c027ff27a481ca",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      97
+     ]
+    },
+    {
+     "situation": [
+      102,
+      163
+     ],
+     "expected_outcome": [
+      165,
+      259
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "a55529840492e23ccc9426eced730abd705a1ea0f472b95eb176c8944e468a63",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      435
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "bb482c04e2ce45ca749073f41ebd6fcbdfda67dafecf232933b89695e104731d",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      101
+     ],
+     "expected_outcome": [
+      103,
+      173
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "9d0e3d7ccbaae4d246b592598226b2070af968ad1e29340930548c86ab576a0e",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      193
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "4d91470c421832c606c7e18e08104223e3266df5945655eb15bae4d017be4a11",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      133
+     ],
+     "expected_outcome": [
+      135,
+      181
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "caf5d2a1f66a63a605df56a7e5a2636cddcafe6d6201736872d343435d5bfe9d",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      113
+     ]
+    },
+    {
+     "situation": [
+      131,
+      365
+     ],
+     "expected_outcome": [
+      367,
+      441
+     ]
+    },
+    {
+     "situation": [
+      446,
+      583
+     ],
+     "expected_outcome": [
+      585,
+      651
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "228ec3b04a7b49d6809f1b84296dbe728586d7d859ba890f0a5cff762808cf00",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      330
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "6ae660948f08343ce6cf53268d73c3b5ee1871ef0967aa6373c20c20c85718c6",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      208
+     ]
+    },
+    {
+     "situation": [
+      226,
+      286
+     ],
+     "expected_outcome": [
+      288,
+      330
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "752821fd41292c912196a4cb273a294a8d05a70d289eeccaa5b831d03240e9d5",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      138
+     ],
+     "expected_outcome": [
+      140,
+      263
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "539ec19c54be7026b33f737c462631c1024d9f29d7ca2ef7eb9bbfa8c73f0b79",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      41
+     ],
+     "expected_outcome": [
+      43,
+      72
+     ]
+    },
+    {
+     "situation": [
+      90,
+      247
+     ],
+     "expected_outcome": [
+      249,
+      285
+     ]
+    },
+    {
+     "situation": [
+      299,
+      345
+     ],
+     "expected_outcome": [
+      347,
+      382
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "21aa8a8003f2797c38801e9283cf46d5ef2416efff13c878d581094dbc87aad6",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      260
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "45b19a4ec03283b6aaf61fd14c9b4b170171c97fda722ef2ec49215275c7aa0e",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      130
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "c5e09b70d44945286fa772f57f77fe58685d2aa50ce268c634a170d83df53284",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      181
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "074b0bac3b992b1246e73a1474d166338c475dbb5a85dc2c85355af1ead653b2",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      29
+     ],
+     "expected_outcome": [
+      31,
+      148
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "f57565767e459a10c03eaf788ca70d51e8e52348be0ec793d73ef2b3ba677a97",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      181
+     ]
+    },
+    {
+     "situation": [
+      186,
+      302
+     ],
+     "expected_outcome": [
+      309,
+      399
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "84298cc7827f082f0076ce68ddef4c6539744dc766229160aae80935505cafb2",
+   "kind": "interaction",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      49
+     ],
+     "expected_outcome": [
+      51,
+      160
+     ]
+    },
+    {
+     "situation": [
+      168,
+      179
+     ],
+     "expected_outcome": [
+      181,
+      292
+     ]
+    },
+    {
+     "situation": [
+      299,
+      324
+     ],
+     "expected_outcome": [
+      326,
+      363
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "d176350e5d0c9c939d0d1d1a43d34cc15569edba172dff38ede371f6a48e57bf",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      104,
+      154
+     ],
+     "expected_outcome": [
+      0,
+      100
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "66f2d90a9b536f8ed44c98c28af32d10c66b0cc606c42b11183aebeccb1c84a4",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "848774874e9f928ab816da15eae283628c42168955e7d8ff99b5fd8a18a21801",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      177
+     ]
+    },
+    {
+     "situation": [
+      182,
+      219
+     ],
+     "expected_outcome": [
+      221,
+      276
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "d5ded720b7fd535af835010f88966baedaa19075533688debccab42ecee62c0f",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      86
+     ]
+    },
+    {
+     "situation": [
+      104,
+      179
+     ],
+     "expected_outcome": [
+      181,
+      226
+     ]
+    },
+    {
+     "situation": [
+      240,
+      447
+     ],
+     "expected_outcome": [
+      449,
+      483
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "85002013923771228675395dea4cf10b0af5297b2f05d5aec36859ac76ce43c3",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      150
+     ],
+     "expected_outcome": [
+      152,
+      206
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "7c26ff17ec376818c85d88aafd359eb0e0a7311dd82438149baa77f6b05a5bf1",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      134
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "f866a7023ac0c8b48baca027f03ad4790ae983f9126545258803456bd0a674fb",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      212
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "ad864517da438437650990f54023de72d9d52118bb9ce2874595b01ea88085c6",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      202
+     ]
+    },
+    {
+     "situation": [
+      207,
+      231
+     ],
+     "expected_outcome": [
+      233,
+      319
+     ]
+    },
+    {
+     "situation": [
+      376,
+      412
+     ],
+     "expected_outcome": [
+      330,
+      372
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "73f67d7fb19c25d66124b3c2df6fc822795fe7bc27671e70471152e86571dca3",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      54
+     ],
+     "expected_outcome": [
+      56,
+      138
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "48a3344dab8e2014bfc01191537ccc06f25f0f09c4283e9f7147b1e0eb517c20",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      136,
+      269
+     ],
+     "expected_outcome": [
+      0,
+      126
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "95ce20488cdc322b4ad9d902733063b0dcca01ebc994a667533184d1f85600c5",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      44,
+      86
+     ],
+     "expected_outcome": [
+      0,
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "bb3a0446b191b0e2619e997837f7010416ff8f23dbe09fa9f669d96daeaf2b12",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      174
+     ],
+     "expected_outcome": [
+      176,
+      255
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "7ad5fc4828816e1daa00d5477fc2821f40d574560883b307c4898d63f84a999f",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      145
+     ]
+    },
+    {
+     "situation": [
+      150,
+      199
+     ],
+     "expected_outcome": [
+      201,
+      228
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "aaa7c738e5fbcca52b5fb18a55727a5c13e27fe1bdf42fed272685675876e3e6",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      5,
+      50
+     ],
+     "expected_outcome": [
+      52,
+      195
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "e226787c7547392fb99673201537567bde8e46f8d886ab3a17ef866ac23a457d",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      69
+     ],
+     "expected_outcome": [
+      71,
+      216
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "6b4ceffc74e512d4d623712701832b042daeca1f197aeac884e100bdc14284ec",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      21
+     ],
+     "expected_outcome": [
+      23,
+      133
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "482d966a3ceb1dea01c5743bfaafb2ca1da44eb56c1d6e10176c145d971ea82d",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      24
+     ],
+     "expected_outcome": [
+      26,
+      204
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "f1be263216fecc56836ed9ed7cc8fcd775019d9bc283ec9faa3cc6ac13c47942",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      93
+     ],
+     "expected_outcome": [
+      95,
+      153
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "e3abc5fc6d0eafe665b5de798a96bbc57694983086b5144859ca7b28493ed96c",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      48
+     ]
+    },
+    {
+     "situation": [
+      119,
+      133
+     ],
+     "expected_outcome": [
+      50,
+      109
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "e449bbf1364fc253344c485957f98a4c11e732b5525c41de0cf31533664d62c3",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      283
+     ]
+    },
+    {
+     "situation": [
+      288,
+      322
+     ],
+     "expected_outcome": [
+      324,
+      361
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "57faac26ab0b498dfd49252927994d336ada58921f653acb34d5fdd7386635df",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      124
+     ]
+    },
+    {
+     "situation": [
+      129,
+      178
+     ],
+     "expected_outcome": [
+      180,
+      236
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "9351ec2f4e615678f57643981b12a5097948e43b1929f104425376ba17e6f15e",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      165
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "8f4b2435c6fa734055c7aacec82509c2d75c3ffb17425590274d0b42f85c2ba6",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      80,
+      101
+     ],
+     "expected_outcome": [
+      0,
+      76
+     ]
+    },
+    {
+     "situation": null,
+     "expected_outcome": [
+      103,
+      233
+     ]
+    },
+    {
+     "situation": [
+      342,
+      435
+     ],
+     "expected_outcome": [
+      235,
+      338
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "499fb81a650e902cb63e03498136eff259a0f6dc8667c47fa5470133eb113e64",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      38
+     ],
+     "expected_outcome": [
+      40,
+      181
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "df83fb4aed03db6d325db26d98ef362a35f0ab69841eaeceaecd15f2ef3d63b5",
+   "kind": "mechanic",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      91
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "72fea9f533b3979656156abbde9878d3d3b416c68a70aa260e35431bd3770b97",
+   "kind": "clarification",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      33
+     ],
+     "expected_outcome": [
+      35,
+      256
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "215b069d484574c485e60a6ae796d58fe99e0d3a81106348c4ed997429b1f338",
+   "kind": "clarification",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      86
+     ]
+    },
+    {
+     "situation": [
+      91,
+      148
+     ],
+     "expected_outcome": [
+      150,
+      254
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "148666a93f509583a0a911b5eab23bedf1459c90d0b050234228e288872d84a7",
+   "kind": "clarification",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      204
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "ef8153523b056f3cf1b6c0377e5e6175bc1cd7f284fc48e98f6ffde9f5110c53",
+   "kind": "clarification",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      18
+     ],
+     "expected_outcome": [
+      20,
+      75
+     ]
+    },
+    {
+     "situation": [
+      96,
+      113
+     ],
+     "expected_outcome": [
+      115,
+      211
+     ]
+    },
+    {
+     "situation": [
+      216,
+      230
+     ],
+     "expected_outcome": [
+      232,
+      355
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "792d54743cdcff188947b1c2ae56d94441912bdeab266545b98aac27f56bf767",
+   "kind": "clarification",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      162
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "b484b72ba60637befc2ad7185a0c0b8c7ae64636e3241b6cddda51d9ee89985a",
+   "kind": "clarification",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      98
+     ],
+     "expected_outcome": [
+      100,
+      160
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "e52a4d133963cccb67eb4845b7d8d3f9bc0bb037efc7269f83de9eadafd18df4",
+   "kind": "clarification",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      38
+     ],
+     "expected_outcome": [
+      40,
+      161
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "cf1b9b2b2ff1e7014d68ecd44a8e2484cd8c829fa53e06934e388ffb9ac94f67",
+   "kind": "clarification",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      34
+     ],
+     "expected_outcome": [
+      36,
+      74
+     ]
+    },
+    {
+     "situation": [
+      105,
+      155
+     ],
+     "expected_outcome": [
+      76,
+      101
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "15e06b457302a5501b9858aa9f8b6f704b9e81867954d9103ee15e26d5da5536",
+   "kind": "clarification",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": null,
+     "expected_outcome": [
+      0,
+      234
+     ]
+    }
+   ]
+  },
+  {
+   "text_sha256": "5e5ee0486ee6a4546875ff6fde0bdd064a779bca5e9d1fde9d4611ee7fdf9d03",
+   "kind": "clarification",
+   "set": "holdout",
+   "cases": [
+    {
+     "situation": [
+      3,
+      86
+     ],
+     "expected_outcome": [
+      88,
+      147
+     ]
+    },
+    {
+     "situation": [
+      152,
+      186
+     ],
+     "expected_outcome": [
+      188,
+      257
+     ]
+    }
+   ]
+  }
+ ]
+}

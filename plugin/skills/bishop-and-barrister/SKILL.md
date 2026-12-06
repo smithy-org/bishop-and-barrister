@@ -157,6 +157,13 @@ Every lookup prints the document's effective date, so there's no need for `toc` 
 - **Cite the section and its version:** `IPG 2.3 (effective September 23, 2024)`; for the JAR, its heading.
 - **These documents never override the CR on gameplay.** They say how a tournament handles a mistake.
 
+## Test scenarios
+
+If the user wants official rulings as test cases (for a rules engine, a test suite, or to study interactions),
+read `reference/scenarios.md` and run `python scripts/judge.py scenarios`. Each scenario keeps the ruling
+verbatim; its situation and outcome are excerpts of it, and its rules are inferred, not official. Never write an
+outcome the ruling doesn't state.
+
 ## Challenges
 
 **Nothing you answer is recorded.** If the user wants to challenge a ruling or an answer, or to introduce a rule

@@ -61,6 +61,9 @@ ufficiali e sul testo Oracle aggiornato delle carte invece che sulla memoria, e 
   a un giudice.
 - **Ricorsi.** Contesta una risposta davanti a cinque giudici avversariali; solo un caso approvato all'unanimità
   entra nel tuo registro. Vedi [CHALLENGE.md](plugin/skills/bishop-and-barrister/CHALLENGE.md).
+- **Scenari di test.** I ruling ufficiali che nominano due carte, o una carta e una meccanica, esportati come
+  test di interazione strutturati per motori di regole, con il ruling testuale accanto. Vedi
+  [scenarios.md](plugin/skills/bishop-and-barrister/reference/scenarios.md).
 - **In locale.** Il tuo registro dei ruling e i documenti restano sul tuo computer.
 
 ## Requisiti
