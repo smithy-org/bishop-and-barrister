@@ -27,7 +27,7 @@ jobs:
         run: python -m ruff check plugin/skills/bishop-and-barrister/scripts
       - name: Build the API reference
         working-directory: plugin/skills/bishop-and-barrister/scripts
-        run: python -m pdoc --docformat google -o ${{ github.workspace }}/site card challenge judge lookup s3 sources update_rules
+        run: python -m pdoc --docformat google -o ${{ github.workspace }}/site card challenge judge lookup s3 scenarios sources update_rules
       - name: Keep it as an artifact
         uses: actions/upload-artifact@v7
         with:

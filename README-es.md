@@ -60,6 +60,9 @@ oficiales y del texto Oracle actual de las cartas, en lugar de hacerlo de memori
 - **Honesto cuando no hay respuesta clara.** Si nada oficial resuelve una pregunta, lo dice y te remite a un juez.
 - **Impugnaciones.** Impugna una respuesta ante cinco jueces adversarios; solo un caso unánime entra en tu registro.
   Consulta [CHALLENGE.md](plugin/skills/bishop-and-barrister/CHALLENGE.md).
+- **Escenarios de prueba.** Las resoluciones oficiales que nombran dos cartas, o una carta y una mecánica,
+  exportadas como pruebas de interacción estructuradas para motores de reglas, con la resolución literal al lado.
+  Ver [scenarios.md](plugin/skills/bishop-and-barrister/reference/scenarios.md).
 - **Local.** Tu registro de resoluciones y tus documentos se quedan en tu equipo.
 
 ## Requisitos

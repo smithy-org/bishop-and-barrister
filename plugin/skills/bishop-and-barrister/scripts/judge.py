@@ -14,6 +14,7 @@ Usage:
     python scripts/judge.py search "humility opalescence" --agent
     python scripts/judge.py search --card "Blood Artist" --rule 603.10a
     python scripts/judge.py show <id> --agent
+    python scripts/judge.py scenarios --kind interaction  # official rulings as test scenarios (JSON lines)
     python scripts/judge.py recheck                     # flag rulings and rules whose sources changed
     python scripts/judge.py index                       # rebuild the search index
     python scripts/judge.py migrate                     # move rulings from the retired `record` into challenges
@@ -938,6 +939,20 @@ def cmd_show(args) -> int:
     die(f"No ruling {args.id}.")
 
 
+def cmd_scenarios(args) -> int:
+    """Run `scenarios`: export the official rulings as structured test scenarios (scenarios.py).
+
+    Args:
+        args: The parsed command line; see scenarios.run().
+
+    Returns:
+        The exit status.
+    """
+    import scenarios  # noqa: PLC0415  (scenarios.py imports this module)
+
+    return scenarios.run(args)
+
+
 def cmd_recheck(args) -> int:
     """Run `recheck`: flag rulings whose cited text changed, and reopen rules whose sources changed.
 
@@ -1335,7 +1350,7 @@ def sync_now() -> int:
 # Neither ever stops the command: a problem is noted once on stderr, and the local record carries on.
 SYNC_INTERVAL = float(os.environ.get("BISHOP_AND_BARRISTER_SYNC_INTERVAL") or 600)
 AUTO_TIMEOUT = 5
-READS = {"search", "show", "challenge status", "challenge show", "challenge list", "challenge trace"}
+READS = {"search", "show", "scenarios", "challenge status", "challenge show", "challenge list", "challenge trace"}
 WRITES = {"build", "migrate", "recheck", "challenge open", "challenge brief", "challenge edit", "challenge confirm",
           "challenge add", "challenge verify", "challenge withdraw", "challenge resolve"}
 
@@ -1428,6 +1443,20 @@ def main() -> int:
     p = sub.add_parser("recheck", help="flag rulings whose cited rules or Oracle text changed")
     p.add_argument("--offline", action="store_true", help="check CR citations only")
     p.set_defaults(func=cmd_recheck)
+
+    p = sub.add_parser("scenarios", help="export official rulings as structured test scenarios (reference/scenarios.md)")
+    p.add_argument("--card", action="append", default=[], help="only scenarios involving this card, or [[Name]] (repeatable)")
+    p.add_argument("--kind", action="append", choices=["interaction", "mechanic", "clarification", "vague"],
+                   help="only scenarios of this kind (repeatable)")
+    p.add_argument("--format", choices=["jsonl", "json", "text"], default="jsonl", help="output format (default jsonl)")
+    p.add_argument("--needs", choices=["situation", "expected_outcome"],
+                   help="only scenarios with a case whose field the parse left empty")
+    p.add_argument("--annotations", help="JSON lines of model-written fields to fill empty ones (checked, marked as the model's)")
+    p.add_argument("--limit", type=int, help="print at most this many")
+    p.add_argument("--stats", action="store_true", help="print counts by kind and confidence instead")
+    p.add_argument("--cards-file", help="load card names from a local Scryfall oracle_cards bulk file")
+    p.add_argument("--refresh-cards", action="store_true", help="download the card names again")
+    p.set_defaults(func=cmd_scenarios)
 
     p = sub.add_parser("sync", help="sync the record with the remote store, if one is set (local only otherwise)")
     p.add_argument("--setup", action="store_true", help="set the remote store, after checking it")

@@ -61,6 +61,9 @@ aktuellen Oracle-Kartentexts beantwortet statt aus dem Gedächtnis, und die Rege
   einen Judge.
 - **Anfechtungen.** Fechte eine Antwort vor fünf kritischen Judges an; nur ein einstimmig angenommener Fall kommt in
   dein Archiv. Siehe [CHALLENGE.md](plugin/skills/bishop-and-barrister/CHALLENGE.md).
+- **Testszenarien.** Offizielle Rulings, die zwei Karten oder eine Karte und eine Mechanik nennen, als
+  strukturierte Interaktionstests für Regel-Engines exportiert, das Ruling wörtlich daneben. Siehe
+  [scenarios.md](plugin/skills/bishop-and-barrister/reference/scenarios.md).
 - **Lokal.** Dein Ruling-Archiv und deine Dokumente bleiben auf deinem Rechner.
 
 ## Voraussetzungen
