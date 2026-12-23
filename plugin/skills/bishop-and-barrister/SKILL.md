@@ -1,7 +1,7 @@
 ---
 name: bishop-and-barrister
 description: "Answers Magic: the Gathering rules questions from the Comprehensive Rules, current Oracle text and the tournament documents, with rule citations, instead of from memory."
-when_to_use: "Use whenever the user asks how cards interact, whether a play is legal, what happens when two effects conflict, how the stack, priority, layers or state-based actions resolve, or anything involving a specific card's wording, even for questions that seem simple. Also when the user quotes card text, describes a board state, asks \"does X work with Y\", or mentions rule numbers, judge calls, tournament penalties or format legality, and for format rules: deck size, starting life, mulligans, who plays first, best-of-three matches, sideboarding and multiplayer."
+when_to_use: "Use whenever the user asks how cards interact, whether a play is legal, what happens when two effects conflict, how the stack, priority, layers or state-based actions resolve, or anything involving a specific card's wording, even for questions that seem simple. Also when the user quotes card text, describes a board state, asks \"does X work with Y\", or mentions rule numbers, judge calls, tournament penalties or format legality, and for format rules: deck size, starting life, mulligans, who plays first, best-of-three matches, sideboarding, multiplayer, and Commander brackets and Game Changers."
 ---
 
 # Bishop & Barrister: Magic: the Gathering rules
@@ -125,7 +125,7 @@ for who starts, mulligans, the first draw, matches and sideboarding:
 | `constructed.md` | Standard, Pioneer, Modern, Legacy, Vintage |
 | `pauper.md`      | Pauper                                     |
 | `limited.md`     | Draft, Sealed                              |
-| `commander.md`   | Commander                                  |
+| `commander.md`   | Commander, its brackets and Game Changers  |
 | `brawl.md`       | Brawl (the CR's 60-card and Arena's 100-card)|
 | `oathbreaker.md` | Oathbreaker (its own 906.x numbering isn't the CR's) |
 | `matches.md`     | Starting a game, matches of several games, sideboarding |

@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: commander-bracket-3-chrome-mox
+expected_outcome: |
+  No, not Bracket 3 as it stands. Chrome Mox is a Game Changer in the permanent fast mana category, and Bracket 3 allows up to three Game Changers but none from that category (Commander Brackets Beta Update, December 14, 2026). Bracket 4 fits: up to six Game Changers, at most three of them permanent fast mana. Without Chrome Mox the deck meets Bracket 3's card limits. Brackets are expectations for the talk before a game, not deck legality: the deck is legal in Commander either way (as of 2026-12-23).
+  Question type: deck-legality. Sources: Wizards' bracket update of December 14, 2026; reference/formats/commander.md.

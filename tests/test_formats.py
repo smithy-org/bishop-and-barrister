@@ -58,6 +58,19 @@ class HeaderTest(unittest.TestCase):
         self.assertEqual(stale, [("a.md", ["MTR February 27, 2026 → June 1, 2026"])])
 
 
+class GameChangersTest(unittest.TestCase):
+    def test_the_list_holds_as_many_cards_as_it_says(self):
+        text = (FORMATS / "commander.md").read_text(encoding="utf-8")
+        total = int(re.search(r"The Game Changers, (\d+) cards", text).group(1))
+        names = []
+        for count, cards in re.findall(r"^- \*\*[A-Z][a-z ]+ \((\d+)\):\*\* ((?:.+\n(?:  .+\n)*))", text, re.M):
+            listed = [" ".join(card.split()) for card in cards.split(";")]
+            self.assertEqual(len(listed), int(count), cards)
+            names += listed
+        self.assertEqual(len(names), total)
+        self.assertEqual(len(set(names)), total)
+
+
 @unittest.skipUnless(paths.rules_file().exists() and (paths.docs_dir() / "mtr.json").exists(),
                      "needs the downloaded CR and MTR (sources.py update)")
 class CitationTest(unittest.TestCase):
