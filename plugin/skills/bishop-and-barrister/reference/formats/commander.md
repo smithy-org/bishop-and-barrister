@@ -27,3 +27,48 @@ sources:
 - **Banned list:** Commander's is kept by Wizards (magic.wizards.com/en/formats/commander, level 1); `card.py`
   reports a card's Commander legality.
 - Starting a game and matches: `matches.md`.
+
+## Brackets
+
+Checked 2026-12-23 against the "Commander Brackets Beta Update" of December 14, 2026
+(magic.wizards.com/en/news/announcements/commander-brackets-beta-update-december-14-2026, level 1). Still a beta.
+Wizards' next check-ins are March 8, June 21, October 4 and December 13, 2027: after one, check the page again.
+
+**Brackets are not deck legality.** Wizards calls them descriptions of what to expect, not rules, for the talk
+before a game; the table can agree otherwise. A deck that breaks its bracket's line is still a legal deck. Match
+the deck to the bracket's intent as well as to its card limits.
+
+| Bracket         | Turns before losing | Game Changers                               | More than one extra turn | Two-card combos | Mass land denial |
+| --------------- | ------------------- | ------------------------------------------- | ------------------------ | --------------- | ---------------- |
+| 1 Exhibition    | About nine          | None                                        | Not intended             | No              | No               |
+| 2 Battlecruiser | About eight         | None                                        | Not intended             | No              | No               |
+| 3 Clash         | About seven         | Up to three, none of them permanent fast mana | Not intended           | No              | No               |
+| 4 High-Power    | About five          | Up to six, at most three permanent fast mana | Yes                     | Yes             | No               |
+| 5 Unlimited     | No expectation      | No limit                                    | Yes                      | Yes             | Yes              |
+
+- **Extra turns:** the question is whether the player intends to take more than one extra turn. One extra-turn
+  card is usually fine; two, or one in a deck built to reuse it, is not.
+- **Two-card combos:** what counts is a combo the player meant to have. One that needs an opponent's card, or that
+  comes up by accident, doesn't break the line. Bracket 3's old "before turn six" wording is gone.
+- **Bracket 5** joins the former Brackets 4 (Optimized) and 5 (cEDH). It includes cEDH but isn't only cEDH.
+  Brackets 2 and 3 were called Core and Upgraded.
+- **Sol Ring** is not a Game Changer.
+
+The Game Changers, 59 cards, by Wizards' category:
+
+- **Disruption (17):** Aura Shards; Braids, Cabal Minion; Cyclonic Rift; Drannith Magistrate; Farewell; Fierce
+  Guardianship; Force of Will; Glacial Chasm; Grand Arbiter Augustin IV; Humility; Narset, Parter of Veils; Notion
+  Thief; Opposition Agent; Orcish Bowmasters; Teferi's Protection; Tergrid, God of Fright; The Tabernacle at
+  Pendrell Vale
+- **Tutors (15):** Crop Rotation; Demonic Consultation; Demonic Tutor; Enlightened Tutor; Entomb; Gamble; Gifts
+  Ungiven; Imperial Seal; Intuition; Mystical Tutor; Natural Order; Survival of the Fittest; Tainted Pact; Vampiric
+  Tutor; Worldly Tutor
+- **Resource advantage (11):** Bolas's Citadel; Field of the Dead; Griselbrand; Jeska's Will; Mana Drain;
+  Necropotence; Rhystic Study; Seedborn Muse; Smothering Tithe; Sylvan Primordial; The One Ring
+- **Permanent fast mana (12):** Ancient Tomb; Chrome Mox; Gaea's Cradle; Gemstone Caverns; Grim Monolith; Lion's Eye
+  Diamond; Mana Vault; Mishra's Workshop; Mox Amber; Mox Diamond; Mox Opal; Serra's Sanctum
+- **Combo pieces (4):** Ad Nauseam; Displacer Kitten; Thassa's Oracle; Underworld Breach
+
+Added on December 14, 2026: Demonic Consultation, Displacer Kitten, Entomb, Gemstone Caverns, Griselbrand, Mana
+Drain, Mox Amber, Mox Opal, Sylvan Primordial and Tainted Pact. Removed: Biorhythm, Coalition Victory, Consecrated
+Sphinx and Panoptic Mirror.

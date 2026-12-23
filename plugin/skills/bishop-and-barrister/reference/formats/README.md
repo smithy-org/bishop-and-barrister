@@ -11,7 +11,7 @@ rules.
 | `constructed.md` | Standard, Pioneer, Modern, Legacy, Vintage |
 | `pauper.md`      | Pauper                                     |
 | `limited.md`     | Draft, Sealed                              |
-| `commander.md`   | Commander                                  |
+| `commander.md`   | Commander, its brackets and Game Changers  |
 | `brawl.md`       | Brawl (the CR's and MTG Arena's)           |
 | `oathbreaker.md` | Oathbreaker                                |
 | `matches.md`     | Who starts, mulligans, the first draw, matches of several games, sideboarding, digital clients |
